@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # EduPath AI
 
 Unified digital platform for **career guidance** and **university admission preparation**. From self-discovery to a clear admission plan.
@@ -87,6 +86,3 @@ Use **Load demo profile** on Profile or Recommendations to skip diagnostics and 
 ## License
 
 Hackathon prototype. No production warranty.
-=======
-# EduPath
->>>>>>> c31909acee3d58b9deff913445b364d6ec427bdf
